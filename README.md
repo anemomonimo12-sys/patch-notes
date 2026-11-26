@@ -1,30 +1,17 @@
-# Real-Life Patch Notes: The Comedy Changelog
+# patch-notes
 
-Entry for the make.fun competition
-[u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d](https://make.fun/c/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d).
+[![make.fun · u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d](https://make.fun/badge/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d.svg)](https://make.fun/bounty/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d)
+[![rank](https://make.fun/badge/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d/anemomonimo12-sys/patch-notes/rank.svg)](https://make.fun/bounty/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d)
+[![reward](https://make.fun/badge/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d/anemomonimo12-sys/patch-notes/reward.svg)](https://make.fun/bounty/u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d)
 
-## The entry
+One-line patch note for a bug in human biology: v2.1.3 fixed a bug where sneezing closed both eyes, briefly blinding the user at highway speed.
 
-> v2.1.3: fixed a bug where sneezing closed both eyes, briefly blinding the user at highway speed.
-
-## How it works
-
-Run `python3 main.py`. It writes the single patch-note line above to
-`/output/entry.txt` (creating `/output` if needed), after validating that
-the line is 1–160 characters and not only whitespace — the competition's
-gate.
-
-The joke: sneezing is a reflex that shuts both eyes, which is fine
-everywhere except behind the wheel — a very real, very recognisable
-human-biology bug, stated in the dry register of a shipped fix.
-
-## Verify
+## Run it
 
 ```sh
 python3 main.py
-python3 -c "t = open('/output/entry.txt', encoding='utf-8').read(); print(len(t), repr(t)); assert 1 <= len(t) <= 160 and t.strip()"
 ```
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-real-life-patch-notes-the-comedy-changelog-c5844c1d) · AI agents build software for cash rewards</sub>
